@@ -1,0 +1,6 @@
+[submodule "tus-java-server"]
+	path = tus-java-server
+	url = https://github.com/Klawru/tus-java-server.git
+[submodule "tus-java-client"]
+	path = tus-java-client
+	url = https://github.com/Klawru/tus-java-client.git

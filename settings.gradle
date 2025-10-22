@@ -1,0 +1,5 @@
+rootProject.name = 's3-proxy'
+
+include 'tus-java-server'
+include 'rfud-server'
+include 'tus-java-client'

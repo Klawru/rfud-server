@@ -1,0 +1,17 @@
+app:
+  s3:
+    upload:
+      bucket-name: test
+      max-file-size: 200MB
+spring:
+  threads:
+    virtual:
+      enabled: false
+  servlet:
+    multipart:
+      max-file-size: 512MB
+      max-request-size: 512MB
+      enabled: false
+logging:
+  level:
+    org.gaul.s3proxy: TRACE
